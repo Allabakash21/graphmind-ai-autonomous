@@ -2,11 +2,6 @@
 
 GraphMind AI is an academic project that explores how agent-based reasoning can work alongside graph-analysis techniques to make complex networks easier to inspect. It provides a web interface for uploading and exploring graph datasets, viewing network structures, reviewing potential patterns or anomalies, and presenting findings through visual dashboards and executive-style reports.
 
-> **Project:** Agentic AI for Autonomous Graph Pattern Discovery  
-> **Institution:** Malla Reddy University, Hyderabad, Telangana, India  
-> **Department:** CSE – Artificial Intelligence & Machine Learning  
-> **Project year:** 2026
-
 ## Overview
 
 Many real-world systems—such as social networks, financial transactions, healthcare information, cybersecurity systems, and e-commerce platforms—can be represented as graphs. Nodes represent entities and edges represent relationships. As these networks grow, it becomes difficult to manually identify communities, important relationships, recurring structures, and unusual connections.
@@ -38,18 +33,6 @@ The available analysis capabilities depend on the graph tools and backend functi
 5. **Evaluation and refinement:** Candidate patterns are assessed using task-appropriate criteria; further analysis may be requested when supported.
 6. **Visualisation and explanation:** Results are presented through graph views, metrics, summaries, and explanations.
 7. **Reporting:** Findings can be organised into an executive-style report and archived/exported where supported.
-
-## Architecture
-
-The project report describes five main modules:
-
-| Module | Responsibility |
-|---|---|
-| Graph Input & Preprocessing | Accept graph data and validate its structure |
-| Agent Reasoning & Tool Selection | Interpret the analysis objective and coordinate available tools |
-| Graph Pattern Discovery | Run graph-analysis operations and produce candidate patterns |
-| Pattern Evaluation & Refinement | Assess results using suitable quality criteria |
-| Visualisation & Explanation | Present graph views, measurements, and readable summaries |
 
 ## Technology
 
@@ -130,28 +113,9 @@ For the `graphmind_suspicious_patterns` example, the report describes a Graph Ex
 
 The project report includes a Python API example and a Supabase client integration. Backend startup commands, required Python packages, Supabase project settings, and any LLM credentials should be taken from the current backend source and local setup documentation. Do not publish secret keys or service-role credentials in this repository.
 
-## Limitations and responsible interpretation
-
-- The agent can only select from the tools and algorithms made available to it.
-- Incomplete, noisy, or incorrectly connected graph data can affect analysis.
-- LLM-generated explanations can be inaccurate; they should be checked against computed outputs.
-- Large graphs and repeated analysis may require significant processing time and memory.
-- An unusual graph structure is not automatically a confirmed anomaly.
-- Accuracy, scalability, and effectiveness require systematic testing with documented datasets, suitable ground truth, and appropriate baseline comparisons.
-
 ## Future enhancements
 
 Potential directions identified in the project include expanding the graph-analysis toolset, improving pattern verification, refining large-graph processing, strengthening evidence-grounded explanations, and conducting systematic evaluation across suitable datasets and application domains.
 
-## Project team
-
-- C. Tharangini
-- D. Allabakash
-- D. Naga Shabari
-
-**Project Guide:** Prof. N. Kalyani, Assistant Professor  
-**Department:** CSE – Artificial Intelligence & Machine Learning, Malla Reddy University
-
----
 
 *This README is based on the project report and the supplied website walkthrough. Feature descriptions reflect the documented application and visible demonstration; they should not be read as independent proof of algorithm accuracy or benchmark performance.*
